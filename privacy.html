@@ -5,9 +5,9 @@
 <main>
 
 <h1>Privacy Policy</h1>
-<p class="meta">Drive Curator (iOS app) &middot; Effective October 3, 2026</p>
+<p class="meta">Drive Curator (iOS app) &middot; Effective October 3, 2026 &middot; Updated November 8, 2026</p>
 
-<p>Drive Curator turns your drive into a live podcast about the places you pass. This policy explains, in plain language, what the app does with your information. The short version: there is <b>no account</b>, we use your location only to find and tell you stories about nearby places, we <b>do not run ads</b>, we <b>do not sell</b> your data, and we do not track you across other companies' apps or websites.</p>
+<p>Drive Curator turns your drive into a live podcast about the places you pass. This policy explains, in plain language, what the app does with your information. The short version: there is <b>no account</b>, we use your location to find and tell you stories about nearby places (and, rounded to about 1&nbsp;km, in our usage analytics), we <b>do not run ads</b>, we <b>do not sell</b> your data, and we do not track you across other companies' apps or websites.</p>
 
 <h2>1. What we collect and why</h2>
 
@@ -17,10 +17,10 @@
 <p>The app also keeps a running total of miles and stories on your device ("Your road so far"). That total is stored only on your device.</p>
 
 <h3>Anonymous device ID and usage analytics</h3>
-<p>The first time you open the app it creates a random anonymous identifier (stored on your device as <code>dc_uid</code>). It is not your name, not your Apple ID, and not the advertising identifier. The app sends basic usage events to our server (<code>/api/track</code>) tagged with this random ID and a per-launch session ID. Events can include: the event type and time, whether you are on the free or Curator+ plan, the place name of a story, your approximate location (rounded to about 1&nbsp;km), the radius and interests you selected, the narrator voice chosen, and technical details about how a story was produced (for example which AI engine answered and how long the text was). We use this to understand what works, fix problems and control costs.</p>
+<p>The first time you open the app it creates a random anonymous identifier (stored on your device as <code>dc_uid</code>). It is not your name, not your Apple ID, and not the advertising identifier. The app sends basic usage events to our server (<code>/api/track</code>) tagged with this random ID and a per-launch session ID. Events can include: the event type and time, whether you are on the free or Curator+ plan, the place name of a story, your approximate location (rounded to about 1&nbsp;km), the radius and interests you selected, the narrator voice chosen, and technical details about how a story was produced (for example which AI engine answered and how long the text was). We also log diagnostic events, such as the reason audio playback or the map failed and how many times, to find and fix reliability problems. We use this to understand what works, fix problems and control costs.</p>
 
 <h3>Ratings and reports</h3>
-<p>If you tap thumbs up, thumbs down or "Report" on a story, the app sends (<code>/api/rate</code>) that choice, the story's topic and area, the reason you picked, an optional note you type (up to 300 characters), and your anonymous device ID. Ratings help good stories surface and bad or inaccurate ones fade out. Please don't put personal information in report notes.</p>
+<p>If you tap thumbs up, thumbs down or "Report" on a story, the app sends (<code>/api/rate</code>) that choice, the story's topic and area, the reason you picked, an optional note you type (up to 300 characters), and your anonymous device ID. It also sends the location the story was made for (or your current location) and your interest choices, so we can find the matching shared story; our server works out the coarse map area from that. Ratings also feed our aggregate story statistics. Ratings help good stories surface and bad or inaccurate ones fade out. Please don't put personal information in report notes.</p>
 
 <h3>Email address (optional)</h3>
 <p>Providing an email address is optional. If you join a Curator+ waitlist or email sign-up form (offered in our web version), the email address you enter is sent to our server (<code>/api/waitlist</code>) and stored so we can contact you about Curator+ and the app. You can ask us to remove it at any time. If you email us for support, we receive your address and message and use them only to reply.</p>
