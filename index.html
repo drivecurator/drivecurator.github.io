@@ -1,24 +1,76 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Drive Curator</title><meta name="description" content="Drive Curator turns your drive into a live podcast about the places you pass."><link rel="stylesheet" href="style.css"></head><body>
-<header class="site"><a class="brand" href="index.html">Drive<span>Curator</span></a><a class="nav" href="support.html">Support</a><a class="nav" href="privacy.html">Privacy Policy</a><a class="nav" href="terms.html">Terms of Use</a></header>
-<main>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Drive Curator</title>
+<meta name="description" content="Gettysburg: the 20th Maine charged down Little Round Top with bayonets. True stories about the places you pass, told as you drive.">
+<link rel="canonical" href="https://drivecurator.github.io/">
+<link rel="stylesheet" href="style.css">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Gettysburg: the 20th Maine charged down Little Round Top with bayonets.">
+<meta property="og:description" content="True stories about the places you pass, told as you drive. From Drive Curator.">
+<meta property="og:url" content="https://drivecurator.github.io/">
+<meta property="og:image" content="https://drivecurator.github.io/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Drive Curator wordmark beside a story card about Little Round Top at Gettysburg.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Gettysburg: the 20th Maine charged down Little Round Top with bayonets.">
+<meta name="twitter:description" content="True stories about the places you pass, told as you drive. From Drive Curator.">
+<meta name="twitter:image" content="https://drivecurator.github.io/assets/og-image.png">
+</head>
+<body>
+<header class="site">
+  <a class="brand" href="index.html">Drive<span>Curator</span></a>
+</header>
 
-<h1>Drive Curator</h1>
-<p>A live podcast about wherever you are. Drive Curator follows your drive and narrates true stories about the places you're passing &mdash; no account or sign-up needed.</p>
-<p><a class="appstore" href="https://apps.apple.com/us/app/id6818882908">Download on the App Store</a></p>
-<div class="card">
-<h2>Pages</h2>
-<ul><li><a href="support.html">Support &amp; FAQ</a> &mdash; how it works, subscriptions, location settings, contact</li>
-<li><a href="privacy.html">Privacy Policy</a> &mdash; what the app collects and why</li></ul>
-</div>
-<div class="card">
-<h2>Stories</h2>
-<ul><li><a href="stories/cumberland-homesteads-i40-exit-317.html">Cumberland Homesteads and the Homesteads Tower</a> &mdash; near I-40 exit 317 in Crossville</li>
-<li><a href="stories/parkers-crossroads-i40-exit-108.html">Parkers Crossroads battlefield history</a> &mdash; I-40 exit 108</li>
-<li><a href="stories/stones-river-battlefield-i24-exit-76.html">Stones River National Battlefield history</a> &mdash; I-24 exit 76 in Murfreesboro</li></ul>
-</div>
-<p class="meta">Questions? Email <a href="mailto:drivecurator@gmail.com">drivecurator@gmail.com</a>.</p>
+<main>
+  <section class="hero">
+    <div class="hero-copy">
+      <h1>Gettysburg: the 20th Maine charged down Little Round Top with bayonets.</h1>
+      <p class="subhead">True stories about the places you pass, told as you drive.</p>
+      <!-- Official Apple badge, unmodified. Height 48px (Apple minimum is 40px); padding on the link is 1/4 of the badge height (12px) of clear space. -->
+      <a class="badge-link" href="https://apps.apple.com/us/app/id6818882908">
+        <img class="badge badge-light" src="assets/Download_on_the_App_Store_Badge_US-UK_RGB_blk_092917.svg" width="144" height="48" alt="Download on the App Store">
+        <img class="badge badge-dark" src="assets/Download_on_the_App_Store_Badge_US-UK_RGB_wht_092917.svg" width="144" height="48" alt="Download on the App Store">
+      </a>
+      <ul class="benefits">
+        <li>Stories play automatically as you drive.</li>
+        <li>The true history of the road you're on.</li>
+      </ul>
+    </div>
+    <div class="hero-media">
+      <!-- Replaceable hero image: assets/hero.png. Swap this one file (keep the same path) to change the hero; landmark photos later. -->
+      <img class="hero-shot" src="assets/hero.png" width="1284" height="2778" alt="A Drive Curator story card about Little Round Top at Gettysburg, playing in the app.">
+    </div>
+  </section>
+
+  <section class="story-cards" aria-labelledby="stories-heading">
+    <h2 id="stories-heading">Stories</h2>
+    <ul>
+      <li>
+        <a class="story-card" href="stories/cumberland-homesteads-i40-exit-317.html">
+          <span class="story-place">Crossville, I-40 exit 317</span>
+          <span class="story-title">Cumberland Homesteads and the Homesteads Tower</span>
+        </a>
+      </li>
+      <li>
+        <a class="story-card" href="stories/parkers-crossroads-i40-exit-108.html">
+          <span class="story-place">I-40 exit 108</span>
+          <span class="story-title">Parkers Crossroads battlefield history</span>
+        </a>
+      </li>
+      <li>
+        <a class="story-card" href="stories/stones-river-battlefield-i24-exit-76.html">
+          <span class="story-place">Murfreesboro, I-24 exit 76</span>
+          <span class="story-title">Stones River National Battlefield history</span>
+        </a>
+      </li>
+    </ul>
+  </section>
 </main>
+
 <footer>&copy; 2026 Drive Curator &middot; <a href="privacy.html">Privacy Policy</a> &middot; <a href="terms.html">Terms of Use</a> &middot; <a href="support.html">Support</a> &middot; <a href="mailto:drivecurator@gmail.com">drivecurator@gmail.com</a></footer>
-</body></html>
+</body>
+</html>
